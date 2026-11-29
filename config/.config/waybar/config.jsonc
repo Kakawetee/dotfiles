@@ -20,8 +20,9 @@
 	"custom/sep#2",
     	"niri/window"
     ],
-    "modules-right": [
-        "pulseaudio",
+    "modules-right": [ 
+    "custom/niri-events",
+    "pulseaudio",
 	"network",
 	"custom/ethname",
 	"clock",
@@ -138,5 +139,9 @@
 	"exec": "~/.config/waybar/scripts/mpris-sep.sh",
      	"format": "{}",
      	"tooltip": false
-     }
+     },
+    "custom/niri-events": {
+        "exec": "/home/kakawete/.local/bin/niri-events",
+        // "return-type": "json"
+    }
 }
