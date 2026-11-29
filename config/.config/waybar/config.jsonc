@@ -141,7 +141,7 @@
      	"tooltip": false
      },
     "custom/niri-events": {
-        "exec": "/home/kakawete/.local/bin/niri-events",
+        // "exec": "/home/kakawete/.local/bin/niri-events",
         // "return-type": "json"
     }
 }
