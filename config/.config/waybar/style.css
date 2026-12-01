@@ -97,6 +97,11 @@ button:hover {
     padding: 2px 13px 2px 15px;
 }
 
+#custom-niri-events.error {
+    color: #f2a0a0;
+    padding: 0 10px;
+}
+
 menu {
     background: #040b10;
     border: 1px solid @accent;
