@@ -6,7 +6,10 @@
     "spacing": 4, // Gaps between modules (4px)
     "layer": "top",
     "position": "top",
-   
+  
+    "margin-top": 6,    // barra flotante: separación con los bordes de la pantalla
+    "margin-left": 8,
+    "margin-right": 8,
     
     "modules-left": [
 	"custom/launcher",
