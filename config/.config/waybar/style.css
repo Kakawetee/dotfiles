@@ -22,7 +22,7 @@
 @define-color red       #f38ba8;
 
 /* Barra flotante: un único bloque oscuro y redondeado */
-@define-color bar      rgba(30, 30, 46, 0.92);
+@define-color bar      rgba(30, 30, 46, 0.99 /* 0.92 */);      /* 1 da error, no respeta border-radius */
 /* Todos los módulos comparten el mismo fondo, un punto más claro que la barra */
 @define-color module   rgba(49, 50, 68, 0.55);
 
@@ -31,7 +31,7 @@ window#waybar {
     color: @text;
     border-radius: 16px;
     /* borde fino malva sin cambiar el tamaño (el margen flotante va en config.jsonc) */
-    box-shadow: inset 0 0 0 1px rgba(203, 166, 247, 0.35);
+    /* box-shadow: inset 0 0 0 1px rgba(203, 166, 247, 0.4); */
     transition-property: background-color;
     transition-duration: .5s;
 }
