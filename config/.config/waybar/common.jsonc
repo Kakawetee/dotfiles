@@ -19,7 +19,7 @@
 	"custom/gpu"
     ],
     "modules-center": [ 
-	"mpris",
+	"custom/music",
 	"custom/sep#2",
     "niri/window"
     ],
@@ -37,8 +37,8 @@
 
     "custom/launcher": {
     	"format": "<span font_size='large'>\uf380</span> " ,
-    	"tooltip": false,
-    	"on-click": "fuzzel"
+    	"tooltip": false
+        //	"on-click": "sudo dnf upgrade"
     },
     "clock": {
         "format": "<span rise='750'>󰥔 </span>{:%H:%M}",
@@ -84,18 +84,14 @@
         },
         "on-click": "pavucontrol"
     },
-    "mpris": {
-	    "format": "{status_icon} {dynamic}",
-	    "status-icons": {
-		"playing": " ",
-		"paused": " "
-	},
-	"dynamic-order": ["title", "artist"],
-	"dynamic-len": 40,
-	"tooltip-format": "{player}: {artist} - {title}",
-	"on-click": "playerctl play-pause",
-	"on-click-right": "playerctl next",
-	"on-click-middle": "playerctl previous"
+    "custom/music": {
+    "exec": "~/.config/waybar/scripts/music.sh",
+    "escape": true,
+	"max-length": 40,
+	"tooltip": false,
+	"on-click": "playerctl play-pause 2>/dev/null",
+	"on-click-right": "playerctl next 2>/dev/null",
+	"on-click-middle": "playerctl previous 2>/dev/null"
 
     },
     "group/power": {
@@ -138,8 +134,8 @@
 	"tooltip": false
     },
      "custom/sep#2": {
-	"exec": "~/.config/waybar/scripts/mpris-sep.sh",
-     	"format": "{}",
+	    "exec": "~/.config/waybar/scripts/music.sh sep", // It takes sep as a parameter
+     	"format": "<span font_size='x-large'>{}</span>",
      	"tooltip": false
      },
     "custom/niri-events": {

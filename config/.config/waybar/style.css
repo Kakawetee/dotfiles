@@ -58,7 +58,7 @@ button:hover {
 #cpu, 
 #memory,
 #custom-gpu,
-#mpris,
+#custom-music,
 #window,
 #pulseaudio,
 #network,
@@ -124,9 +124,9 @@ button:hover {
 #custom-gpu { color: @lavender; }
 
 /* Multimedia y audio: rosa (atenuado si está en pausa o silenciado) */
-#mpris,
+#custom-music,
 #pulseaudio { color: @pink; }
-#mpris.paused { color: @overlay0; }
+#custom-music.paused { color: @overlay0; }
 #pulseaudio.muted { color: @overlay0; }
 
 /* Ventana activa: neutro y sin negrita para no competir */
@@ -134,7 +134,7 @@ button:hover {
     color: @subtext0;
     font-weight: normal;
 }
-#mpris { font-weight: normal; }
+#custom-music { font-weight: normal; }
 
 /* Red: azul, rojo si se cae */
 #network,
@@ -153,7 +153,7 @@ button:hover {
 
 /* Hover: el módulo se aclara un punto */
 #custom-launcher,
-#mpris,
+#custom-music,
 #pulseaudio,
 #network,
 #custom-ethname,
@@ -163,7 +163,7 @@ button:hover {
     transition: background-color .2s;
 }
 #custom-launcher:hover,
-#mpris:hover,
+#custom-music:hover,
 #pulseaudio:hover,
 #network:hover,
 #custom-ethname:hover,
