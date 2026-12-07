@@ -206,3 +206,7 @@ menuitem:hover {
     background: @surface0;
     color: @mauve;
 }
+
+window#waybar.bar2k * {
+    font-size: 18px;
+}
