@@ -34,7 +34,7 @@
 	"custom/lock"
     ],
     "custom/launcher": {
-	"format": "<span font_size='x-large'></span> " ,
+	"format": "<span font_size='large'>\uf380</span> " ,
 
 	"tooltip": false,
 	"on-click": "fuzzel"

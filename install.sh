@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 mkdir -p ~/.local/bin
 
 # config -> ~/.config   zsh -> ~/.zshrc     git -> ~/.gitconfig
-stow -t ~ config zsh git
+stow -t ~ config zsh git wallpapers
 
 # bin -> ~/.local/bin   (vpn.sh)
 stow -t ~/.local/bin bin
