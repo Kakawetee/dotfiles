@@ -21,7 +21,7 @@
     "modules-center": [ 
 	"mpris",
 	"custom/sep#2",
-    	"niri/window"
+    "niri/window"
     ],
     "modules-right": [ 
     "custom/niri-events",
@@ -33,11 +33,12 @@
 	"custom/power",
 	"custom/lock"
     ],
-    "custom/launcher": {
-	"format": "<span font_size='large'>\uf380</span> " ,
 
-	"tooltip": false,
-	"on-click": "fuzzel"
+
+    "custom/launcher": {
+    	"format": "<span font_size='large'>\uf380</span> " ,
+    	"tooltip": false,
+    	"on-click": "fuzzel"
     },
     "clock": {
         "format": "<span rise='750'>󰥔 </span>{:%H:%M}",
@@ -69,25 +70,23 @@
     	"on-click": "nm-connection-editor"
     },
     "custom/ethname": {
-   	"exec": "nmcli -t -f TYPE,NAME connection show --active | awk -F: '$1==\"802-3-ethernet\"{print $2; exit}'",
+   	    "exec": "nmcli -t -f TYPE,NAME connection show --active | awk -F: '$1==\"802-3-ethernet\"{print $2; exit}'",
     	"interval": 5,
     	"escape": true,
     	"format": "<span font_size='medium' rise='150'>\udb80\ude00 </span> {}",
     	"on-click": "nm-connection-editor"
     },
     "pulseaudio": {
-        "format": "{icon}  {volume}% {format_source}",
-        "format-muted": "\uf6a9 mute {format_source}",
-	"format-source": "\uf130 {volume}%",
-        "format-source-muted": "\uf131",
+        "format": "{icon}  {volume}% ",
+        "format-muted": "\uf6a9 muted ",
         "format-icons": {
             "default": ["\uf026", "\uf027", "\uf028"]
         },
         "on-click": "pavucontrol"
     },
     "mpris": {
-	"format": "{status_icon} {dynamic}",
-	"status-icons": {
+	    "format": "{status_icon} {dynamic}",
+	    "status-icons": {
 		"playing": " ",
 		"paused": " "
 	},
@@ -146,5 +145,8 @@
     "custom/niri-events": {
         // "exec": "/home/kakawete/.local/bin/niri-events",
         // "return-type": "json"
+    },
+    "niri/window": {
+        "max-length": 45
     }
 }

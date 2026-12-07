@@ -1,6 +1,6 @@
 * {
     font-family: "Agave Nerd Font", sans-serif; 
-    font-size: 16px;
+    font-size: 15px;
     border: none;
     border-radius: 0;
 }
@@ -101,7 +101,7 @@ button:hover {
 }
 
 #pulseaudio{
-    padding: 4px 20px 2px 20px;
+    padding: 4px 9px 2px 17px;
 }
 
 
