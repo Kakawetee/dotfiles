@@ -13,7 +13,8 @@
     
     "modules-left": [
 	"custom/launcher",
-	"custom/sep"
+	"custom/sep",
+    "custom/niri-events"
     ],
     "modules-center": [ 
 	"custom/music",
@@ -21,7 +22,6 @@
     "niri/window"
     ],
     "modules-right": [ 
-    "custom/niri-events",
     "pulseaudio",
 	"network",
 	"custom/ethname",
@@ -121,8 +121,8 @@
      	"tooltip": false
      },
     "custom/niri-events": {
-        // "exec": "/home/kakawete/.local/bin/niri-events",
-        // "return-type": "json"
+        "exec": "/home/kakawete/.local/bin/niri-events",
+        "return-type": "json"
     },
     "niri/window": {
         "max-length": 45
