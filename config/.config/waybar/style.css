@@ -55,9 +55,6 @@ button:hover {
 
 
 #custom-launcher,
-#cpu, 
-#memory,
-#custom-gpu,
 #custom-music,
 #window,
 #pulseaudio,
@@ -93,17 +90,6 @@ button:hover {
 #clock{
     padding: 4px 20px 2px 20px;
 }
-
-#memory{
-    padding: 4px 15px 2px 15px;
-}
-#cpu{
-    padding: 5px 21px 3px 15px;
-}
-#custom-gpu{
-    padding: 4px 11px 3px 15px;
-}
-
 #pulseaudio{
     padding: 4px 9px 2px 17px;
 }
@@ -121,11 +107,6 @@ button:hover {
 /* ───────── Color de fuente por función ───────── */
 
 #custom-launcher { color: @mauve; }
-
-/* Sistema: lavanda */
-#cpu,
-#memory,
-#custom-gpu { color: @lavender; }
 
 /* Multimedia y audio: rosa (atenuado si está en pausa o silenciado) */
 #custom-music,
