@@ -13,10 +13,7 @@
     
     "modules-left": [
 	"custom/launcher",
-	"custom/sep",
-	"cpu",
-	"memory",
-	"custom/gpu"
+	"custom/sep"
     ],
     "modules-center": [ 
 	"custom/music",
@@ -44,21 +41,6 @@
         "format": "<span rise='750'>󰥔 </span>{:%H:%M}",
         "format-alt": "\uf073  {:%Y-%m-%d}",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
-    },
-    "cpu": {
-        "format": "{usage}% <span rise='600'>\uf2db</span>",
-        "tooltip": false
-    },
-
-    "memory": {
-        "format": "{}% <span rise='800'> </span>"
-    },
-    "custom/gpu": {
-    	"exec": "nvidia-smi --query-gpu=utilization.gpu --format=csv,noheader,nounits",
-	"interval": 2,
-	"format": "{}% <span rise='-600' font_size='x-large'>󰢮 </span>",
-	"tooltip": false,
-	"on-click": "nvidia-settings"
     },
     // Since I use Ethernet I dont really care about this
     "network": {
