@@ -4,13 +4,13 @@
 [
     {
         "name": "bar2k",
-        "output": "DP-5",
+        "output": "DP-2",
         "height": 50,
         "include": ["~/.config/waybar/common.jsonc"]
     },
     {
         "name": "bar-normal",
-        "output": "!DP-5",
+        "output": "!DP-2",
         "height": 40,
         "include": ["~/.config/waybar/common.jsonc"]
     }

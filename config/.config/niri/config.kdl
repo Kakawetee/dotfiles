@@ -77,7 +77,7 @@ input {
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Outputs
 // Remember to uncomment the node by removing "/-"!
-output "DP-5" {
+output "DP-2" {
     // Uncomment this line to disable this output.
     // off
 
@@ -108,7 +108,7 @@ output "DP-5" {
     position x=1920 y=0
 }
 
-output "DP-6" {
+output "DP-3" {
 	mode "1920x1080@143.855"
 
 	scale 1
