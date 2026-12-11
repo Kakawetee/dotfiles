@@ -4,20 +4,20 @@
 [
     {
         "name": "bar2k",
-        "output": "DP-2",
+        "output": "DP-5",
         "height": 50,
         "custom/niri-events": {
-            "exec": "~/.local/bin/niri-events --output DP-2",
+            "exec": "~/.local/bin/niri-events --output DP-5",
             "return-type": "json"
         },
         "include": ["~/.config/waybar/common.jsonc"]
     },
     {
         "name": "bar-normal",
-        "output": "!DP-2",
+        "output": "!DP-5",
         "height": 40,
         "custom/niri-events": {
-            "exec": "~/.local/bin/niri-events --output DP-3",
+            "exec": "~/.local/bin/niri-events --output DP-6",
             "return-type": "json"
         },
 
