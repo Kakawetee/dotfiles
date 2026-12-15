@@ -8,6 +8,10 @@
 // https://niri-wm.github.io/niri/Configuration:-Input
 prefer-no-csd
 
+debug {
+    render-drm-device "/dev/dri/by-path/pci-0000:01:00.0-render"
+}
+
 input {
     keyboard {
         xkb {
