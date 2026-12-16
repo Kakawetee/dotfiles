@@ -26,6 +26,8 @@ opt.undofile = true           -- undo persistente entre sesiones
 opt.updatetime = 250
 opt.wrap = false
 
+opt.showmode = false
+
 -- Atajos básicos
 vim.keymap.set("n", "<leader>w", "<cmd>write<CR>")
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
