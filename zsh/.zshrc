@@ -100,9 +100,12 @@ source $ZSH/oh-my-zsh.sh
 # For a full list of active aliases, run `alias`.
 #
 # Example aliases
-# alias zshconfig="mate ~/.zshrc"
+# alias zshconfig="mate ~/.zshrc"if [[ $- == *i* && $TERM == xterm-kitty ]]; then
+    fastfetch
+fi
 # alias ohmyzsh="mate ~/.oh-my-zsh"
-alias vpn="/usr/local/bin/vpn.sh"
+alias vpn="~/.local/bin/vpn.sh"
 alias m="sudo mount -a"
-# alias lunar="/home/kakawete/LunarClient/Lunar\ Client-3.8.0-ow.AppImage &"
 
+if [[ $- == *i* && $TERM == xterm-kitty ]]; then
+    fastfetch

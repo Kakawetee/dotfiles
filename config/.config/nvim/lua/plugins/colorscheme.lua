@@ -5,7 +5,7 @@ return {
     priority = 1000,          -- se carga antes que el resto
     opts = {
         flavour = "mocha",
-        transparent_background = false,
+        transparent_background = true,
         integrations = {
             treesitter = true,
             -- aquí irán telescope, gitsigns, etc. cuando los instales
